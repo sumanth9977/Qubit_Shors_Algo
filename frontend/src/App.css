@@ -1,0 +1,35 @@
+/* App.css - Quantum Computing Simulator Styles */
+
+.App {
+  text-align: center;
+}
+
+.quantum-simulator {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tab-content {
+  min-height: 400px;
+}
+
+.loading-spinner {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Additional quantum simulator styles */
+.quantum-tab-button {
+  transition: all 0.3s ease;
+}
+
+.quantum-tab-button:hover {
+  transform: translateY(-1px);
+}
